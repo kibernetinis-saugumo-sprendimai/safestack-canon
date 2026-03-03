@@ -1,3 +1,16 @@
+
+# PRE-GENESIS ARCHIVE
+
+This repository is archived.
+
+Root authority has moved to:
+https://github.com/safestack-labs/safestack-root-of-trust
+
+This repository represents the pre-root phase of SafeStack.
+It remains available for historical reference only.
+
+---
+
 # SafeStack CANON
 
 This repository defines the canonical integrity anchors for the SafeStack ecosystem.
